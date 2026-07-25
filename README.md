@@ -75,18 +75,13 @@ After successful validation, a confirmation message is displayed and the form is
 
 ---
 
-## 🚀 Live Demo
+## 🌐 Live Demo
 
-**Netlify:**  
-(Add your Netlify website link here)
-
----
+🔗 https://northpeak-digital-srinithya.netlify.app
 
 ## 💻 GitHub Repository
 
-(Add your GitHub repository link here)
-
----
+🔗 https://github.com/srinithyapolineni/northpeak-digital
 
 ## 👩‍💻 Author
 
